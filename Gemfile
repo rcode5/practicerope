@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 source 'https://rubygems.org'
-ruby '4.0.5'
+ruby '4.0.10'
 
 gem 'active_storage_validations'
 gem 'acts-as-taggable-on'
