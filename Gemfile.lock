@@ -1,3 +1,18 @@
+GIT
+  remote: https://github.com/teamcapybara/capybara
+  revision: d9ae2d5b49aa0849205a86d2ac104cc4126e42c5
+  branch: master
+  specs:
+    capybara (3.40.0)
+      addressable
+      matrix
+      mini_mime (>= 0.1.3)
+      nokogiri (~> 1.11)
+      rack (>= 1.6.0)
+      rack-test (>= 0.6.3)
+      regexp_parser (>= 1.5, < 3.0)
+      xpath (~> 3.2)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -150,15 +165,6 @@ GEM
       capistrano (~> 3.7)
       capistrano-bundler
       puma (>= 6.1, < 9.0)
-    capybara (3.40.0)
-      addressable
-      matrix
-      mini_mime (>= 0.1.3)
-      nokogiri (~> 1.11)
-      rack (>= 1.6.0)
-      rack-test (>= 0.6.3)
-      regexp_parser (>= 1.5, < 3.0)
-      xpath (~> 3.2)
     capybara-screenshot (1.0.27)
       capybara (>= 1.0, < 4)
       launchy
@@ -546,7 +552,7 @@ DEPENDENCIES
   capistrano-rails
   capistrano-rbenv
   capistrano3-puma
-  capybara
+  capybara!
   capybara-screenshot
   clearance
   climate_control
