@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # config valid for current version and patch releases of Capistrano
-lock '~> 3.19.1'
+lock '~> 3.20.0'
 
 set :default_env, {
   RBENV_ROOT: fetch(:rbenv_path),
