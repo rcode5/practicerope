@@ -393,7 +393,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdiscount (2.2.7.4)
+    rdiscount (2.2.7.5)
     rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
